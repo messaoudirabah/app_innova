@@ -1,0 +1,32 @@
+{
+  "name": "innova-systeme-desktop",
+  "version": "1.0.0",
+  "description": "INNOVA SYSTÈME Desktop Application",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "electron:start": "electron .",
+    "electron:build": "electron-builder --win portable"
+  },
+  "build": {
+    "appId": "dz.innova.system.desktop",
+    "productName": "INNOVA SYSTEME",
+    "directories": {
+      "output": "dist-desktop"
+    },
+    "files": [
+      "electron/**/*",
+      "frontend/dist/**/*"
+    ],
+    "win": {
+      "icon": "frontend/public/innova_logo.png",
+      "target": [
+        "portable"
+      ]
+    }
+  },
+  "devDependencies": {
+    "electron": "^35.0.0",
+    "electron-builder": "^25.1.8"
+  }
+}
+

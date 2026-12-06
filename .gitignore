@@ -1,0 +1,29 @@
+# Secrets & local env
+backend/.env
+.env
+*.db
+*.sqlite3
+
+# Dependencies
+node_modules/
+frontend/node_modules/
+backend/venv/
+.venv/
+
+# Build outputs & binaries
+dist/
+dist-desktop/
+frontend/dist/
+frontend/android/app/build/
+frontend/android/.gradle/
+frontend/android/build/
+*.apk
+*.exe
+
+# Python / caches / local data
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/backups/
+backend/uploads/
+backend/data/

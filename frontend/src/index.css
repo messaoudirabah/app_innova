@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --color-primary: #A3DF02;
+    --color-primary-dark: #84b700;
+    --color-dark: #0B0F0C;
+    --color-bg-dark: #101411;
+    --color-surface: #171C18;
+    --color-surface-hover: #1f2621;
+    --color-border: #293029;
+    --color-text-main: #F5F7F5;
+    --color-text-muted: #9AA39A;
+  }
+
+  body {
+    background-color: var(--color-bg-dark);
+    color: var(--color-text-main);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, "Fira Sans", "Droid Sans", "Helvetica Neue", sans-serif;
+    margin: 0;
+    padding: 0;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: hidden;
+  }
+}
+
+/* Custom scrollbar for technical desktop UI */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #101411;
+}
+::-webkit-scrollbar-thumb {
+  background: #293029;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A3DF02;
+}
+
+/* Glass and elevation utilities */
+.bg-surface {
+  background-color: #171C18;
+}
+.bg-surface-elevated {
+  background-color: #1c221e;
+}
+.border-subtle {
+  border-color: #293029;
+}
+.text-innova {
+  color: #A3DF02;
+}
+.bg-innova {
+  background-color: #A3DF02;
+}

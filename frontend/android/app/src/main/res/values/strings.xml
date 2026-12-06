@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">INNOVA SYSTÈME</string>
+    <string name="title_activity_main">INNOVA SYSTÈME</string>
+    <string name="package_name">dz.innova.system</string>
+    <string name="custom_url_scheme">dz.innova.system</string>
+</resources>
