@@ -27,9 +27,9 @@ class Settings(BaseModel):
     # Database
     DATABASE_URL: str = _get_database_url()
     
-    # File storage
-    UPLOAD_DIR: Path = BASE_DIR / "uploads"
-    BACKUP_DIR: Path = BASE_DIR / "backups"
+    # File storage (use /tmp on Vercel read-only filesystem)
+    UPLOAD_DIR: Path = (Path("/tmp/innova") if os.getenv("VERCEL") else BASE_DIR) / "uploads"
+    BACKUP_DIR: Path = (Path("/tmp/innova") if os.getenv("VERCEL") else BASE_DIR) / "backups"
     
     # CORS
     BACKEND_CORS_ORIGINS: list[str] = [
@@ -57,4 +57,5 @@ settings = Settings()
 # Ensure directories exist
 settings.UPLOAD_DIR.mkdir(parents=True, exist_ok=True)
 settings.BACKUP_DIR.mkdir(parents=True, exist_ok=True)
-(BASE_DIR / "data").mkdir(parents=True, exist_ok=True)
+if not os.getenv("VERCEL"):
+    (BASE_DIR / "data").mkdir(parents=True, exist_ok=True)
